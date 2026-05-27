@@ -12,7 +12,13 @@ function showTodos() {
   });
 }
 
+function deleteTodo(index) {
+  const removed = todos.splice(index, 1);
+  console.log("Deleted:", removed[0]);
+}
+
 module.exports = {
   addTodo,
-  showTodos
+  showTodos,
+  deleteTodo
 };
